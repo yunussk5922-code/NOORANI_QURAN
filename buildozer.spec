@@ -14,7 +14,7 @@ source.exclude_dirs = venv,.git,__pycache__,.buildozer
 
 version = 1.0.0
 
-requirements = python3,kivy
+requirements = python3,kivy,arabic-reshaper,python-bidi
 
 orientation = portrait
 
